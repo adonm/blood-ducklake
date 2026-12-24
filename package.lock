@@ -1,0 +1,78 @@
+Lock {
+  deps: [
+    LockedDep {
+      name: "arrow"
+      url: "https://github.com/anomalyco/blood.git"
+      version: "0.1.0"
+      ref: "refs/tags/v0.0.21"
+      commit: "37743b769c9addf5c6ed0357caede6d6e8979992"
+      hash: "blake3:9c7859469966f60bfbe040c1f38d90639fd7c8a5bc1c3bed31854f0f45175797"
+      path: "pkg/arrow"
+      deps: ["lz4"]
+    }
+    LockedDep {
+      name: "bsqlite"
+      url: "https://github.com/anomalyco/blood.git"
+      version: "0.1.0"
+      ref: "refs/tags/v0.0.21"
+      commit: "37743b769c9addf5c6ed0357caede6d6e8979992"
+      hash: "blake3:06a28c43ac9bd5e5050b99656eeb8c3e7d2d4f8d37b5182c1cef86bc7755bae7"
+      path: "pkg/bsqlite"
+      caps: [.Clock, .Fs, .Stdio]
+    }
+    LockedDep {
+      name: "columnar"
+      url: "https://github.com/adonm/blood-columnar.git"
+      version: "0.1.0"
+      ref: "refs/tags/v0.1.0"
+      commit: "540ac0859ed833905210dc83f64c03f2bcc30bab"
+      hash: "blake3:0d11cfb37e7f4584441ecc50e487593b7d534f0a14aaabf88f25c7a3ce3251bd"
+    }
+    LockedDep {
+      name: "csv"
+      url: "https://github.com/anomalyco/blood.git"
+      version: "0.1.0"
+      ref: "refs/tags/v0.0.21"
+      commit: "37743b769c9addf5c6ed0357caede6d6e8979992"
+      hash: "blake3:55d4510318efeb8abf7ea1fba95a827e9fa093de31e53256f9345c092cb3a2d8"
+      path: "pkg/csv"
+    }
+    LockedDep {
+      name: "formats"
+      url: "https://github.com/adonm/blood-formats.git"
+      version: "0.1.0"
+      ref: "refs/tags/v0.1.0"
+      commit: "496048267f94c1e1debf0a80acc0a1a143c6e0cf"
+      hash: "blake3:8b9f12bf29e8b83f08d9ffcecb4669e653b5c0d9c7d962c7510f89dbb366ffad"
+      deps: ["arrow", "columnar", "csv", "lz4", "s3fifo", "snappy"]
+      caps: [.Clock, .Scheduler]
+    }
+    LockedDep {
+      name: "lz4"
+      url: "https://github.com/anomalyco/blood.git"
+      version: "0.1.0"
+      ref: "refs/tags/v0.0.21"
+      commit: "37743b769c9addf5c6ed0357caede6d6e8979992"
+      hash: "blake3:3a221a7492a7c1dd34033d8d79e77a5314e2f8723004ad27e2c1980862a25b53"
+      path: "pkg/lz4"
+    }
+    LockedDep {
+      name: "s3fifo"
+      url: "https://github.com/adonm/blood-s3fifo.git"
+      version: "0.1.1"
+      ref: "refs/tags/v0.2.0"
+      commit: "b6484d78e502ef084624045d988a4c185a1b43b0"
+      hash: "blake3:098e18d3042d76a338bf3bbcca0a290b9ec2d3d210bb65b5389209ec1b93a11c"
+      caps: [.Clock, .Scheduler]
+    }
+    LockedDep {
+      name: "snappy"
+      url: "https://github.com/anomalyco/blood.git"
+      version: "0.1.0"
+      ref: "refs/tags/v0.0.21"
+      commit: "37743b769c9addf5c6ed0357caede6d6e8979992"
+      hash: "blake3:48f932f7613a2d72efb40cbed06029eaba2d0fd79cf02227d65bd8134ae47011"
+      path: "pkg/snappy"
+    }
+  ]
+}

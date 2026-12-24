@@ -1,0 +1,14 @@
+/// `ducklake`: pure-Blood DuckLake lakehouse catalog backed by `bsqlite` (SQLite ACID WAL)
+/// and `formats` (Parquet v2 + file/row-group stats pruning) over `s3fifo` (`ObjectStore` +
+/// S3-FIFO `ObjectCache`). Zero `unsafe`, zero FFI.
+Package {
+    name: "ducklake"
+    version: "0.1.0"
+    caps: [.Clock, .Fs, .Stdio, .Scheduler]
+    deps: [
+        Dep { name: "s3fifo", source: .Git { url: "https://github.com/adonm/blood-s3fifo.git", tag: "v0.2.0" }, caps: [.Clock, .Scheduler] }
+        Dep { name: "columnar", source: .Git { url: "https://github.com/adonm/blood-columnar.git", tag: "v0.1.0" } }
+        Dep { name: "formats", source: .Git { url: "https://github.com/adonm/blood-formats.git", tag: "v0.1.0" }, caps: [.Clock, .Scheduler] }
+        Dep { name: "bsqlite", source: .Blood, caps: [.Clock, .Fs, .Stdio] }
+    ]
+}
